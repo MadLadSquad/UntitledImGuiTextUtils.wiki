@@ -1,1 +1,1 @@
-Welcome to the UntitledImGuiTextUtils wiki! Use the sidebar or the list below to navigate the wiki entries. All entries are sorted as a beginner roadmap.
+Welcome to the UntitledImGuiTextUtils wiki! Use the sidebar or the list below to navigate the wiki entries. All entries are sorted as a beginner roadmap. Make sure to follow it sequentially and to read all pages, since features, especially ones in the [Fonts]() entry, are important further on.
