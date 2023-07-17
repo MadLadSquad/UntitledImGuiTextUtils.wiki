@@ -1,5 +1,5 @@
 - [Home](https://github.com/MadLadSquad/UntitledImGuiTextUtils/wiki/Home)
 - [Installation and configuration](https://github.com/MadLadSquad/UntitledImGuiTextUtils/wiki/Installation-and-configuration)
-- [Font functions]()
+- [Font functions](https://github.com/MadLadSquad/UntitledImGuiTextUtils/wiki/Font-functions)
 - [Markup functions]()
 - [Widgets]()
