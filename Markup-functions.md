@@ -74,3 +74,6 @@ There are 2 functions which can be used to render code blocks:
 The `bWrapText` boolean toggles whether to apply word wrapping to the code block. The `backgroundColour` argument is the background colour of the code block. It defaults to being set to the `UIMGUI_BLOCKQUOTE_TEXT_COLOUR` macro, which produces a colour with the following RGB: `rgb(69, 71, 90, 255)`.
 
 ## Showcase
+An example of normal, underlined, highlighted, strikethrough and inline code text, as well as links and code blocks with word wrapping enabled:
+
+![image](https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/5db09476-b17b-46fa-8527-63f6340832d6)
