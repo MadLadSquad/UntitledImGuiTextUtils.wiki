@@ -2,4 +2,4 @@
 - [Installation and configuration](https://github.com/MadLadSquad/UntitledImGuiTextUtils/wiki/Installation-and-configuration)
 - [Font functions](https://github.com/MadLadSquad/UntitledImGuiTextUtils/wiki/Font-functions)
 - [Markup functions](https://github.com/MadLadSquad/UntitledImGuiTextUtils/wiki/Markup-functions)
-- [Widgets]()
+- [Widgets](https://github.com/MadLadSquad/UntitledImGuiTextUtils/wiki/Widgets)
