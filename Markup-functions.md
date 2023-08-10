@@ -15,6 +15,7 @@ Some widgets return this enum, when it is not possible to use the normal dear im
 
 ## Underlining text
 There are 4 functions that can be used to underline text:
+
 1. `Underline(ImColor colour)` - this underlines the element above
 1. `template<typename ...Args> WidgetState Underline(const char* fmt, ImColor colour, Args... args)` - this is a wrapper on top of `ImGui::Text`. It uses the standard format string and the colour argument for the line. Additionally, it takes a templated variadic list of arguments that will be passed to `ImGui::Text`'s variadic list
 1. `UnderlineWrapped(const char* text, const char* end, ImColor colour)` - Renders underlined text with wrapping. The last argument is the colour for the line, the first 2 are pointers to the beginning and end of the string, respectively.
@@ -26,6 +27,7 @@ All functions, except the first one, return a `WidgetState` enum representing th
 
 ## Strikethrough text
 There are 4 functions that can be used to render strikethrough text:
+
 1. `Strikethrough(ImColor colour)` - this applies a strikethrough line to the element above
 1. `template<typename ...Args> WidgetState Strikethrough(const char* fmt, ImColor colour, Args... args)` - this is a wrapper on top of `ImGui::Text`. It uses the standard format string and the colour argument for the line. Additionally, it takes a templated variadic list of arguments that will be passed to `ImGui::Text`'s variadic list.
 1. `StrikethroughWrapped(const char* text, const char* end, ImColor colour)` - Renders strikethrough text with wrapping. The last argument is the colour for the line, the first 2 are pointers to the beginning and end of the string, respectively.
@@ -37,6 +39,7 @@ All functions, except the first one, return a `WidgetState` enum representing th
 
 ## Highlight
 There are 4 functions that can be used to render highlighted text:
+
 1. `Highlight(ImColor colour)` - this applies highlights the element above
 1. `template<typename ...Args> WidgetState Highlight(const char* fmt, ImColor colour, Args... args)` - this is a wrapper on top of `ImGui::Text`. It uses the standard format string and the colour argument for the highlight. Additionally, it takes a templated variadic list of arguments that will be passed to `ImGui::Text`'s variadic list.
 1. `HighlightWrapped(const char* text, const char* end, ImColor colour)` - Renders highlighted text with wrapping. The last argument is the colour for the highlight, the first 2 are pointers to the beginning and end of the string, respectively.
@@ -48,6 +51,7 @@ All functions, except the first one, return a `WidgetState` enum representing th
 
 ## Links
 There are 3 functions that can be used to render links:
+
 1. `Link(const char* text, ImColor colour, const std::function<void(const char* link)>& clicked)` - Renders a link without word wrapping
 1. `LinkWrapped(const char* text, const char* end, ImColor colour, const std::function<void(const char* link)>& clicked)` - Renders a link with word wrapping
 1. `LinkWrapped(const std::string& text, ImColor colour, const std::function<void(const char* link)>& clicked)` - An abstraction on top of the above function to use `std::string` instead of providing `begin` and `end` pointers.
@@ -58,6 +62,7 @@ The `clicked` function is the function that will be called when the link is clic
 
 ## Inline code
 There are 4 functions which can be used to render inline code:
+
 1. `CodeInline(const char* begin, const char* end, ImColor backgroundColour)` - Renders inline code given pointers to the beginning and end of the string
 1. `CodeInline(const std::string& text, ImColor backgroundColour)` - Abstraction on top of the above function using `std::string`, instead of pointers to the beginning and end of the string
 1. The 2 `CodeInlineWrapped` functions are the same as the first 2 functions, but they render text with word wrapping enabled
@@ -68,6 +73,7 @@ Inline code differs from `CodeBlock` as it does not fill the whole available spa
 
 ## Code blocks
 There are 2 functions which can be used to render code blocks:
+
 1. `CodeBlock(const char* begin, const char* end, bool bWrapText, ImColor backgroundColour)` - Renders a code block given a pointer to the beginning and end of the string
 1. `CodeBlock(const std::string& text, bool bWrapText, ImColor backgroundColour)` - Abstraction on top of the function above, using `std::string` instead of pointer to the beginning and end of the string
 
