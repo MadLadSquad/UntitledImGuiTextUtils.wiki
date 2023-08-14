@@ -7,6 +7,13 @@ Make sure to also have a relatively up-to-date dear imgui version, and that `img
 ```
 Finally, to include the library, simply include `UImguiTextUtils.h`.
 
+## Configuration
+### Disabling C++ strings
+By default, we have additional functions that use `std::string` for convenience. To disable C++ strings, define the `UIMGUI_TEXT_UTILS_DISABLE_STRING` macro.
+
+### Using custom C++ strings
+If you want to replace `std::string` with another `std::string`-compatible C++ string, simply define the `UIMGUI_TEXT_UTILS_CUSTOM_STRING` macro and make sure it is equal to the type of the string. Then, define the `UIMGUI_TEXT_UTILS_CUSTOM_STRING_INCLUDE` macro, where its value should be a string pointing to the type's header to include.
+
 # Integrating into your project
 At some point after dear imgui is initialised, make sure to configure your data. All data is stored in the `UImGui::TextUtilsData` struct, which looks like this:
 ```cpp
