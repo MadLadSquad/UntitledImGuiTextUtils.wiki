@@ -46,3 +46,6 @@ void setData()
     UImGui::TextUtils::initTextUtilsData(&data);
 }
 ```
+
+## Testing out the library
+In classic dear imgui fashion, we offer a demo window that showcases all features of the library. To use it, simply call `UImGui::TextUtils::ShowDemoWindow`.
