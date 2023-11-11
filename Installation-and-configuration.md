@@ -1,7 +1,9 @@
 # Installation
-Installing [UntitledImGuiTextUtils](https://github.com/MadLadSquad/UntitledImGuiTextUtils) is easy. Simply put all code into your project's code and compile them into your binary statically.
+Installing [UntitledImGuiTextUtils](https://github.com/MadLadSquad/UntitledImGuiTextUtils) is easy. 
+Simply put all code into your project's code and compile them into your binary statically.
 
-Make sure to also have a relatively up-to-date dear imgui version, and that `imgui.h` is in the include path, so that it can be included in the following way:
+Make sure to also have a relatively up-to-date dear imgui version, and that `imgui.h` is in the include path, 
+so that it can be included in the following way:
 ```cpp
 #include <imgui.h>
 ```
@@ -9,13 +11,18 @@ Finally, to include the library, simply include `UImguiTextUtils.h`.
 
 ## Configuration
 ### Disabling C++ strings
-By default, we have additional functions that use `std::string` for convenience. To disable C++ strings, define the `UIMGUI_TEXT_UTILS_DISABLE_STRING` macro.
+By default, we have additional functions that use `std::string` for convenience. 
+To disable C++ strings, define the `UIMGUI_TEXT_UTILS_DISABLE_STRING` macro.
 
 ### Using custom C++ strings
-If you want to replace `std::string` with another `std::string`-compatible C++ string, simply define the `UIMGUI_TEXT_UTILS_CUSTOM_STRING` macro and make sure it is equal to the type of the string. Then, define the `UIMGUI_TEXT_UTILS_CUSTOM_STRING_INCLUDE` macro, where its value should be a string pointing to the type's header to include.
+If you want to replace `std::string` with another `std::string`-compatible C++ string, simply define the 
+`UIMGUI_TEXT_UTILS_CUSTOM_STRING` macro and make sure it is equal to the type of the string. 
+Then, define the `UIMGUI_TEXT_UTILS_CUSTOM_STRING_INCLUDE` macro, where its value should be a string pointing to the 
+type's header to include.
 
 # Integrating into your project
-At some point after dear imgui is initialised, make sure to configure your data. All data is stored in the `UImGui::TextUtilsData` struct, which looks like this:
+At some point after dear imgui is initialised, make sure to configure your data. All data is stored in the 
+`UImGui::TextUtilsData` struct, which looks like this:
 ```cpp
 struct IMGUI_API TextUtilsData
 {
@@ -28,12 +35,15 @@ struct IMGUI_API TextUtilsData
     std::function<void(const char*)> defaultLinkClickEvent = [](const char*) -> void {};
 };
 ```
-The `ImFont*` variables are pointers to dear imgui fonts, these will be used by different functions to render with specific font styles, thus, make sure that valid fonts are provided.
+The `ImFont*` variables are pointers to dear imgui fonts, these will be used by different functions to render with 
+specific font styles, thus, make sure that valid fonts are provided.
 
 The last variable is the default link click event. It gets called when the user clicks on a link.
 
 ## Setting the data
-To set the data, simply call `UImGui::TextUtils::initTextUtilsData` and pass a pointer to a `TextUtilsData` struct as an argument. You have to store the struct yourself, so make sure it is not deallocated, until no further calls to the library are made.
+To set the data, simply call `UImGui::TextUtils::initTextUtilsData` and pass a pointer to a `TextUtilsData` struct 
+as an argument. You have to store the struct yourself, so make sure it is not deallocated, until no further calls to 
+the library are made.
 
 Example code:
 ```cpp
@@ -55,4 +65,5 @@ void setData()
 ```
 
 ## Testing out the library
-In classic dear imgui fashion, we offer a demo window that showcases all features of the library. To use it, simply call `UImGui::TextUtils::ShowDemoWindow`.
+In classic dear imgui fashion, we offer a demo window that showcases all features of the library. 
+To use it, simply call `UImGui::TextUtils::ShowDemoWindow`.
