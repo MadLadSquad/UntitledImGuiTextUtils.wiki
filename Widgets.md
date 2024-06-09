@@ -31,7 +31,8 @@ information on top of the word annotated by it. Normally, it looks like this:
 
 ![image](https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/cc7feab4-e5ea-4c00-bcbe-6abc70cdd7d7)
 
-Note: We only support horizontal ruby annotation.
+> [!NOTE]
+> We only support horizontal ruby annotation.
 
 There are 2 functions that can be used to render ruby text:
 
