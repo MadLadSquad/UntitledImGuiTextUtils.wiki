@@ -31,4 +31,4 @@ further wiki entries.
 ## Showcase
 All wrapped variants of the functions above, rendering the same string in chronological order:
 
-![image](https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/8277b593-6743-4e45-8748-79380c1cbb24)
+![image](https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/240716ca-626c-4248-bd5e-afa596c66c00)
