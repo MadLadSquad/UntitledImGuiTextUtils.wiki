@@ -15,7 +15,7 @@ The colour argument defines the colour of the blockquote rectangle. By default, 
 Subscript and superscript rendering are bundled into the same function. This is so that we can easily render 
 them both with a single X starting coordinate, so that we can render text like this:
 
-![image](https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/7c7b06cd-1051-4a96-ba8d-af3efd15ba6c)
+<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/7c7b06cd-1051-4a96-ba8d-af3efd15ba6c"/>
 
 There are 2 functions that can be used to render subscript and superscript text:
 
@@ -29,7 +29,7 @@ It is not possible to apply word wrapping for these 2 functions
 whose pronunciation may not be part of the character. For this reason, ruby text provides additional pronunciation 
 information on top of the word annotated by it. Normally, it looks like this:
 
-![image](https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/cc7feab4-e5ea-4c00-bcbe-6abc70cdd7d7)
+<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/cc7feab4-e5ea-4c00-bcbe-6abc70cdd7d7"/>
 
 > [!NOTE]
 > We only support horizontal ruby annotation.
@@ -45,4 +45,4 @@ There are 2 additional arguments, `bWrapAnnotation` and `bWrapText`, these 2 boo
 ## Showcase
 The following picture showcases nested blockquotes with wrapping, subscripts, superscripts and ruby text:
 
-![image](https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/3346b176-f5d1-4a0a-92c6-c8ef8e65d99c)
+<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/3346b176-f5d1-4a0a-92c6-c8ef8e65d99c"/>
