@@ -31,4 +31,4 @@ further wiki entries.
 ## Showcase
 All wrapped variants of the functions above, rendering the same string in chronological order:
 
-<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/240716ca-626c-4248-bd5e-afa596c66c00"/>
+<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/207dd4b1-0f2a-4406-95f2-570dce1dc9d0"/>
