@@ -15,7 +15,7 @@ The colour argument defines the colour of the blockquote rectangle. By default, 
 Subscript and superscript rendering are bundled into the same function. This is so that we can easily render 
 them both with a single X starting coordinate, so that we can render text like this:
 
-<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/7c7b06cd-1051-4a96-ba8d-af3efd15ba6c"/>
+<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/325db87e-f0e4-422f-aa24-cd84c0dc3c40"/>
 
 There are 2 functions that can be used to render subscript and superscript text:
 
@@ -29,7 +29,7 @@ It is not possible to apply word wrapping for these 2 functions
 whose pronunciation may not be part of the character. For this reason, ruby text provides additional pronunciation 
 information on top of the word annotated by it. Normally, it looks like this:
 
-<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/cc7feab4-e5ea-4c00-bcbe-6abc70cdd7d7"/>
+<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/6e34b4c1-011d-4e19-b3b1-8dd552f0d8ab"/>
 
 > [!NOTE]
 > We only support horizontal ruby annotation.
