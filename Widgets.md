@@ -45,4 +45,4 @@ There are 2 additional arguments, `bWrapAnnotation` and `bWrapText`, these 2 boo
 ## Showcase
 The following picture showcases nested blockquotes with wrapping, subscripts, superscripts and ruby text:
 
-<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/3346b176-f5d1-4a0a-92c6-c8ef8e65d99c"/>
+<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/40b1037c-8f50-4c6a-b351-c1512da0a57c"/>
