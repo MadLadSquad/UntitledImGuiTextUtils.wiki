@@ -95,4 +95,4 @@ which produces a colour with the following RGB: `rgb(69, 71, 90, 255)`.
 An example of normal, underlined, highlighted, strikethrough and inline code text, as well as links and code 
 blocks with word wrapping enabled:
 
-<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/5db09476-b17b-46fa-8527-63f6340832d6"/>
+<img style="width: initial; height: initial;" src="https://github.com/MadLadSquad/UntitledImGuiTextUtils/assets/40400590/c4eced26-7a05-4540-a6a2-0efaa2ced362"/>
