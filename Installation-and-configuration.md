@@ -63,6 +63,7 @@ void setData()
     UImGui::TextUtils::initTextUtilsData(&data);
 }
 ```
+At any point, you can also fetch the global `TextUtilsData` structure by calling the `UImGui::TextUtils::getTextUtilsData` function.
 
 ## Testing out the library
 In classic dear imgui fashion, we offer a demo window that showcases all features of the library. 
