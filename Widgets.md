@@ -3,10 +3,10 @@ The following functions render custom widgets.
 ## Blockquotes
 The following functions can be used to create blockquotes:
 
-1. `Blockquote(ImColor colour)` - Renders a block quote rectangle. This can be called multiple times with `ImGui::SameLine` to make a blockquote nesting effect
-1. `template<typename ...Args> void Blockquote(const char* fmt, ImColor colour, Args... args)` - An abstraction on top of `ImGui::Text` and `Blockquote`. Renders a blockquote with `ImGui::Text`. The format string and variadic arguments are passed directly to `ImGui::Text`
-1. `BlockquoteWrapped(const char* text, const char* end, ImColor colour)` - Renders blockquotes with text wrapping, the first 2 arguments are pointers to the beginning and end of the string to be rendered
-1. `BlockquoteWrapped(const std::string& text, ImColor colour)` - An abstraction on top of the above function that uses `std::string` instead of pointers to the beginning and end of the string
+1. `Blockquote(Colour colour)` - Renders a block quote rectangle. This can be called multiple times with `ImGui::SameLine` to make a blockquote nesting effect
+1. `template<typename ...Args> void Blockquote(const char* fmt, Colour colour, Args... args)` - An abstraction on top of `ImGui::Text` and `Blockquote`. Renders a blockquote with `ImGui::Text`. The format string and variadic arguments are passed directly to `ImGui::Text`
+1. `BlockquoteWrapped(const char* text, const char* end, Colour colour)` - Renders blockquotes with text wrapping, the first 2 arguments are pointers to the beginning and end of the string to be rendered
+1. `BlockquoteWrapped(const std::string& text, Colour colour)` - An abstraction on top of the above function that uses `std::string` instead of pointers to the beginning and end of the string
 
 The colour argument defines the colour of the blockquote rectangle. By default, it is set to 
 `UIMGUI_BLOCKQUOTE_TEXT_COLOUR`, which returns the following RGB colour: `rgb(69, 71, 90, 255)`
