@@ -28,6 +28,9 @@ arguments list, just like `ImGui::Text`. Both will render small text, but `Small
 The small font is also used by functions such as `Ruby` and `SubSuperscript`. These functions are explained in 
 further wiki entries.
 
+## `va_list` variants
+All of the above functions that take a variadic list of arguments also have `va_list` alternatives which have the `V` postfix. For example, the variadic version of `Bold` is `BoldV`.
+
 ## Showcase
 All wrapped variants of the functions above, rendering the same string in chronological order:
 
