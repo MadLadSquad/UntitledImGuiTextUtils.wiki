@@ -20,6 +20,12 @@ If you want to replace `std::string` with another `std::string`-compatible C++ s
 Then, define the `UIMGUI_TEXT_UTILS_CUSTOM_STRING_INCLUDE` macro, where its value should be a string pointing to the 
 type's header to include.
 
+### Exporting symbols out of DLLs
+If you want to export the symbols of the library out of a DLL, simply define the `MLS_EXPORT_LIBRARY` macro. 
+Then when building the library, make sure the macro `MLS_LIB_COMPILE` is enabled.
+
+Users of CMake will have that enabled by default.
+
 # Integrating into your project
 At some point after dear imgui is initialised, make sure to configure your data. All data is stored in the 
 `UImGui::TextUtilsData` struct, which looks like this:
