@@ -1,7 +1,7 @@
 The following functions allow you to do text markup.
 
 ## WidgetState
-First, an introduction into the `WidgetState` enum is needed. The enum looks like this:
+First, an introduction to the `WidgetState` enum is needed. The enum looks like this:
 ```cpp
 enum WidgetState
 {
@@ -11,7 +11,7 @@ enum WidgetState
     UIMGUI_TEXT_UTILS_WIDGET_STATE_ALL = UIMGUI_TEXT_UTILS_WIDGET_STATE_CLICKED | UIMGUI_TEXT_UTILS_WIDGET_STATE_HOVERED,
 };
 ```
-Some widgets return this enum, when it is not possible to use the normal dear imgui `IsItemHovered` and 
+Some widgets return this enum when it is not possible to use the normal dear imgui `IsItemHovered` and
 `IsMouseClicked` functions. You can use bitwise operations to check whether a certain state is present.
 
 ## Underlining text
@@ -43,7 +43,7 @@ All functions, except the first one, return a `WidgetState` enum representing th
 ## Highlight
 There are 4 functions that can be used to render highlighted text:
 
-1. `Highlight(Colour colour)` - this applies highlights the element above
+1. `Highlight(Colour colour)` - this applies a highlight to the element above
 1. `template<typename ...Args> WidgetState Highlight(const char* fmt, Colour colour, Args... args)` - this is a wrapper on top of `ImGui::Text`. It uses the standard format string and the colour argument for the highlight. Additionally, it takes a templated variadic list of arguments that will be passed to `ImGui::Text`'s variadic list.
 1. `HighlightWrapped(const char* text, const char* end, Colour colour)` - Renders highlighted text with wrapping. The last argument is the colour for the highlight, the first 2 are pointers to the beginning and end of the string, respectively.
 1. `HighlightWrapped(const std::string& text, Colour)` - An abstraction of the function above, using `std::string` instead of pointers to the beginning and end of the string
@@ -60,18 +60,18 @@ There are 3 functions that can be used to render links:
 1. `LinkWrapped(const char* text, const char* end, Colour colour, const std::function<void(const char* link)>& clicked)` - Renders a link with word wrapping
 1. `LinkWrapped(const std::string& text, Colour colour, const std::function<void(const char* link)>& clicked)` - An abstraction on top of the above function to use `std::string` instead of providing `begin` and `end` pointers.
 
-The `Colour ` argument in all these functions corresponds to the default unvisited colour used on most web browsers, 
-which is, by default, set to the `UIMGUI_LINK_TEXT_UNVISITED` macro, which returns the following RGB colour: `rgb(0, 0, 238, 255)`. Additionally, the `UIMGUI_LINK_TEXT_VISITED` macro is provided, for use when a link is visited. It returns the following RGB colour: `rgb(85, 26, 139, 255)`
+The `Colour ` argument in all these functions corresponds to the default unvisited colour used on most web browsers,
+which is, by default, set to the `UIMGUI_LINK_TEXT_UNVISITED` macro, which returns the following RGB colour: `rgb(0, 0, 238, 255)`. Additionally, the `UIMGUI_LINK_TEXT_VISITED` macro is provided, for use when a link is visited. It returns the following RGB colour: `rgb(85, 26, 139, 255)`.
 
-The `clicked` function is the function that will be called when the link is clicked. It has a default argument that 
-corresponds to the `defaultLinkClickEvent` member of the `TextUtilsData` struct, you have previously set. 
+The `clicked` function is the function that will be called when the link is clicked. It has a default argument that
+corresponds to the `defaultLinkClickEvent` member of the `TextUtilsData` struct that you have previously set.
 You can override it if needed.
 
 ## Inline code
 There are 4 functions which can be used to render inline code:
 
 1. `CodeInline(const char* begin, const char* end, Colour backgroundColour)` - Renders inline code given pointers to the beginning and end of the string
-1. `CodeInline(const std::string& text, Colour backgroundColour)` - Abstraction on top of the above function using `std::string`, instead of pointers to the beginning and end of the string
+1. `CodeInline(const std::string& text, Colour backgroundColour)` - Abstraction on top of the above function using `std::string` instead of pointers to the beginning and end of the string
 1. The 2 `CodeInlineWrapped` functions are the same as the first 2 functions, but they render text with word wrapping enabled
 
 Inline code is rendered with the monospaced font with a background which is provided by the `backgroundColour` argument. 
@@ -84,11 +84,11 @@ is only applied to the extent of each line of text.
 ## Code blocks
 There are 2 functions which can be used to render code blocks:
 
-1. `CodeBlock(const char* begin, const char* end, bool bWrapText, Colour backgroundColour)` - Renders a code block given a pointer to the beginning and end of the string
-1. `CodeBlock(const std::string& text, bool bWrapText, Colour backgroundColour)` - Abstraction on top of the function above, using `std::string` instead of pointer to the beginning and end of the string
+1. `CodeBlock(const char* begin, const char* end, bool bWrapText, Colour backgroundColour)` - Renders a code block given pointers to the beginning and end of the string
+1. `CodeBlock(const std::string& text, bool bWrapText, Colour backgroundColour)` - Abstraction on top of the function above, using `std::string` instead of pointers to the beginning and end of the string
 
-The `bWrapText` boolean toggles whether to apply word wrapping to the code block. The `backgroundColour` argument is 
-the background colour of the code block. It defaults to being set to the `UIMGUI_BLOCKQUOTE_TEXT_COLOUR` macro, 
+The `bWrapText` boolean toggles whether to apply word wrapping to the code block. The `backgroundColour` argument is
+the background colour of the code block. It defaults to being set to the `UIMGUI_BLOCKQUOTE_TEXT_COLOUR` macro,
 which produces a colour with the following RGB: `rgb(69, 71, 90, 255)`.
 
 ## Showcase

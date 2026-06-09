@@ -1,4 +1,4 @@
-In order to use this library in different languages we offer a C API for most of the functions in the library.
+In order to use this library in different languages, we offer a C API for most of the functions in the library.
 
 > [!NOTE]
 > The C API does not require you to use `cimgui` or to have a C header file for dear imgui!
@@ -31,7 +31,7 @@ UImGui_TextUtils_WidgetState UImGui_TextUtils_UnderlineWrapped(const char* text,
 ```
 
 > [!NOTE]
-> The colour argument to variadic functions is always the first one, due to limitations of the C language. 
+> The colour argument to variadic functions is always the first one, due to limitations of the C language.
 
 > [!TIP]
 > If you want to use the default text colour, pass the `UIMGUI_C_TEXT_COLOUR` macro.
@@ -44,5 +44,5 @@ These are the C alternatives of the following C++ types:
 
 The following types are C-only:
 
-1. `UImGui_TextUtils_LinkCallback` the function that's called when a link is clicked
-1. `UImGui_CTextUtilsData` a C handle to a `UImGui::TextUtilsData` object.
+1. `UImGui_TextUtils_LinkCallback` - the function that's called when a link is clicked
+1. `UImGui_CTextUtilsData` - a C handle to a `UImGui::TextUtilsData` object.
