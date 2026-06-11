@@ -36,7 +36,7 @@ information on top of the word annotated by it. Normally, it looks like this:
 
 There are 2 functions that can be used to render ruby text:
 
-1. `Ruby(const char* textBegin, const char* textEnd, const char* annotationBegin, const char* annotationEnd, bool bWrapAnnotation, bool bWrapText` - Given a pointer to the beginning and end of the text and annotation strings, renders text with ruby annotation
+1. `Ruby(const char* textBegin, const char* textEnd, const char* annotationBegin, const char* annotationEnd, bool bWrapAnnotation, bool bWrapText)` - Given a pointer to the beginning and end of the text and annotation strings, renders text with ruby annotation
 1. `Ruby(const std::string& text, const std::string& annotation, bool bWrapAnnotation, bool bWrapText)` - An abstraction on top of the above function that uses `std::string` instead of pointers to the beginning and end of the strings
 
 There are 2 additional arguments, `bWrapAnnotation` and `bWrapText`; these 2 booleans default to `true` and

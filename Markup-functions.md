@@ -22,7 +22,7 @@ There are 4 functions that can be used to underline text:
 1. `UnderlineWrapped(const char* text, const char* end, Colour colour)` - Renders underlined text with wrapping. The last argument is the colour for the line, the first 2 are pointers to the beginning and end of the string, respectively.
 1. `UnderlineWrapped(const std::string& text, Colour)` - An abstraction of the function above, using `std::string` instead of pointers to the beginning and end of the string
 
-The `Colour ` argument in all these functions corresponds to the colour of the line, which is, by default, set to the 
+The `Colour` argument in all these functions corresponds to the colour of the line, which is, by default, set to the 
 `UIMGUI_TEXT_COLOUR` macro, which simply fetches the default text colour. The `Colour` type is the same as an `ImU32`.
 
 All functions, except the first one, return a `WidgetState` enum representing their state.
@@ -48,7 +48,7 @@ There are 4 functions that can be used to render highlighted text:
 1. `HighlightWrapped(const char* text, const char* end, Colour colour)` - Renders highlighted text with wrapping. The last argument is the colour for the highlight, the first 2 are pointers to the beginning and end of the string, respectively.
 1. `HighlightWrapped(const std::string& text, Colour)` - An abstraction of the function above, using `std::string` instead of pointers to the beginning and end of the string
 
-The `Colour ` argument in all these functions corresponds to the colour of the highlight, which is, by default, 
+The `Colour` argument in all these functions corresponds to the colour of the highlight, which is, by default, 
 set to the `UIMGUI_HIGHLIGHT_TEXT_COLOUR`, which returns the following RGB colour: `rgb(255, 255, 0, 64)`.
 
 All functions, except the first one, return a `WidgetState` enum representing their state.
@@ -60,7 +60,7 @@ There are 3 functions that can be used to render links:
 1. `LinkWrapped(const char* text, const char* end, Colour colour, const std::function<void(const char* link)>& clicked)` - Renders a link with word wrapping
 1. `LinkWrapped(const std::string& text, Colour colour, const std::function<void(const char* link)>& clicked)` - An abstraction on top of the above function to use `std::string` instead of providing `begin` and `end` pointers.
 
-The `Colour ` argument in all these functions corresponds to the default unvisited colour used on most web browsers,
+The `Colour` argument in all these functions corresponds to the default unvisited colour used on most web browsers,
 which is, by default, set to the `UIMGUI_LINK_TEXT_UNVISITED` macro, which returns the following RGB colour: `rgb(0, 0, 238, 255)`. Additionally, the `UIMGUI_LINK_TEXT_VISITED` macro is provided, for use when a link is visited. It returns the following RGB colour: `rgb(85, 26, 139, 255)`.
 
 The `clicked` function is the function that will be called when the link is clicked. It has a default argument that

@@ -7,7 +7,7 @@ so that it can be included in the following way:
 ```cpp
 #include <imgui.h>
 ```
-Finally, to include the library, simply include `UImguiTextUtils.h`.
+Finally, to include the library, simply include `UImGuiTextUtils.hpp`.
 
 ## Configuration
 ### Disabling C++ strings
@@ -30,13 +30,13 @@ Users of CMake will have that enabled by default.
 At some point after dear imgui is initialised, make sure to configure your data. All data is stored in the 
 `UImGui::TextUtilsData` struct, which looks like this:
 ```cpp
-struct IMGUI_API TextUtilsData
+struct MLS_PUBLIC_API TextUtilsData
 {
     ImFont* bold;
     ImFont* italic;
     ImFont* boldItalic;
     ImFont* monospace;
-    ImFont* small;
+    ImFont* smallFont;
 
     std::function<void(const char*)> defaultLinkClickEvent = [](const char*) -> void {};
 };
