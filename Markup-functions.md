@@ -67,6 +67,10 @@ The `clicked` function is the function that will be called when the link is clic
 corresponds to the `defaultLinkClickEvent` member of the `TextUtilsData` struct that you have previously set.
 You can override it if needed.
 
+> [!NOTE]
+> Link rendering safely handles URL strings containing percent signs (such as percent-encoded URLs like `%20`), ensuring they are not evaluated as format specifiers.
+
+
 ## Inline code
 There are 4 functions which can be used to render inline code:
 

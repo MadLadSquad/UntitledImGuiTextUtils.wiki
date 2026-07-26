@@ -22,7 +22,7 @@ There are 2 functions that can be used to render subscript and superscript text:
 1. `SubSuperscript(const char* subscriptBegin, const char* subscriptEnd, const char* superscriptBegin, const char* superscriptEnd)` - Given pointers to the beginning and end of the subscript and superscript strings, renders subscript and superscript text
 1. `SubSuperscript(const std::string& subscript, const std::string& superscript)` - Abstraction on top of the function above that uses `std::string` instead of pointers to the beginning and end of the strings to be rendered
 
-It is not possible to apply word wrapping for these 2 functions.
+It is not possible to apply word wrapping for these 2 functions. If either string range is empty or null, only the non-empty portion will be rendered. If both are empty or null, the function will safely perform no rendering.
 
 ## Ruby annotations
 [Ruby annotations](https://en.wikipedia.org/wiki/Ruby_character) are important for languages like Chinese and Japanese that use logographic characters,
@@ -41,6 +41,8 @@ There are 2 functions that can be used to render ruby text:
 
 There are 2 additional arguments, `bWrapAnnotation` and `bWrapText`; these 2 booleans default to `true` and
 `false` respectively, but can be overridden if needed. They control word wrapping for the annotation and main text.
+The main text size is calculated upfront so that the annotation wraps to the width of the text below it without single-frame layout lag. If either text range is empty or null, the non-empty component will be rendered standalone, and if both are empty or null, nothing is rendered.
+
 
 ## Showcase
 The following picture showcases nested blockquotes with wrapping, subscripts, superscripts and ruby text:

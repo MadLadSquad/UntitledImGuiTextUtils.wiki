@@ -29,7 +29,14 @@ The small font is also used by functions such as `Ruby` and `SubSuperscript`. Th
 further wiki entries.
 
 ## `va_list` variants
-All of the above functions that take a variadic list of arguments also have `va_list` alternatives, which have the `V` postfix. For example, the variadic version of `Bold` is `BoldV`.
+All of the above functions that take a variadic list of arguments also have `va_list` alternatives, which have the `V` postfix:
+
+- `BoldV` and `BoldWrappedV`
+- `ItalicV` and `ItalicWrappedV`
+- `BoldItalicV` and `BoldItalicWrappedV`
+- `MonospaceV` and `MonospaceWrappedV`
+- `SmallV` and `SmallWrappedV`
+
 
 ## Showcase
 All wrapped variants of the functions above, rendering the same string in order:

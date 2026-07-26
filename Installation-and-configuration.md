@@ -7,7 +7,7 @@ so that it can be included in the following way:
 ```cpp
 #include <imgui.h>
 ```
-Finally, to include the library, simply include `UImGuiTextUtils.hpp`.
+Finally, to include the library in C++ projects, simply include `UImGuiTextUtils.hpp`. For C projects, include `C/CUImGuiTextUtils.h`.
 
 ## Configuration
 ### Disabling C++ strings

@@ -44,5 +44,6 @@ These are the C alternatives of the following C++ types:
 
 The following types are C-only:
 
-1. `UImGui_TextUtils_LinkCallback` - the function that's called when a link is clicked
+1. `UImGui_TextUtils_LinkCallback` - the function that's called when a link is clicked (`void(*)(const char*)`)
 1. `UImGui_CTextUtilsData` - a C handle to a `UImGui::TextUtilsData` object.
+
